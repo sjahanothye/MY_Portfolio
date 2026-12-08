@@ -20,7 +20,7 @@ export default function Hero() {
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-medium backdrop-blur-sm">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
             <span className="w-2 h-2 rounded-full bg-emerald-400 -ml-4" />
-            <span>Available for Software Engineering & AI/ML Roles</span>
+            <span>Available for Full-Stack Developer & AI/ML Roles</span>
           </div>
 
           {/* Main Greeting & Name */}
@@ -35,7 +35,7 @@ export default function Hero() {
             {/* Designation */}
             <div className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-200">
               <Terminal className="w-5 h-5 text-emerald-400 shrink-0" />
-              <span className="text-base sm:text-xl font-semibold">Software Engineer | AI/ML Enthusiast</span>
+              <span className="text-base sm:text-xl font-semibold">{personalInfo.role}</span>
             </div>
           </div>
 

@@ -1,18 +1,18 @@
 export const personalInfo = {
   name: "Sumaya Jahan Othye",
-  role: "Software Engineer | AI/ML Enthusiast",
-  headline: "Specializing in Full-Stack Web Development, Computer Vision & Deep Learning",
+  role: "Full-Stack Developer | AI/ML Enthusiast",
+  headline: "Specializing in React, Next.js, Node.js, Django & Deep Learning",
   bloodGroup: "A+ (Positive)",
   email: "sjahanothye1@gmail.com",
   phone: "+8801533419019",
   whatsapp: "+8801533419019",
-  location: "59/1, Subash Bosh Avenue, Luxmibazar, Dhaka, Bangladesh",
+  location: "Luxmibazar, Dhaka, Bangladesh",
   github: "https://github.com/sjahanothye",
   linkedin: "https://www.linkedin.com/in/sumaya-jahan-othye",
   vercel: "https://vercel.com/sjahanothye",
   avatar: "/profile.jpg",
   resumeUrl: "/CV_SUMAYA_JAHAN_OTHYE.pdf",
-  bio: `Passionate and driven Computer Science & Engineering graduate from the University of Asia Pacific (Graduated: 2026) with a strong academic foundation (CGPA 3.48). I specialize in Full-Stack Web Development and AI/ML (Deep Learning and Computer Vision), combining analytical thinking with technical problem-solving to build modern, scalable, and user-friendly digital solutions. Through my undergraduate thesis on Deepfake Image Detection using TensorFlow, I gained hands-on expertise in implementing self-supervised learning and computer vision models. I am highly motivated to innovate, collaborate, and create intelligent software applications that solve real-world problems.`,
+  bio: `Computer Science & Engineering graduate from the University of Asia Pacific (2022–2026, CGPA 3.48) with hands-on experience in full-stack web development (React, Next.js, Node.js, Django) and deep learning. Seeking opportunities where I can deliver fast, intuitive web experiences that solve real user problems, grow through real-world products, and contribute to a collaborative engineering team.`,
   story: `My journey into programming began with curiosity about how logical instructions transform into impactful software. Over the years, I've honed my skills through rigorous academic courses, competitive coursework, and practical full-stack projects using React, Next.js, Django, and modern backend services. Alongside web development, my fascination with artificial intelligence led me to deep dive into computer vision and self-supervised learning, culminating in my thesis on deepfake detection. Outside the code editor, I enjoy exploring quantitative analysis, academic research, UI design trends, and engaging in creative brainstorming sessions.`,
   languages: [
     { name: "Bangla", level: "Native" },
@@ -38,6 +38,7 @@ export const skillsData = {
         { name: "TypeScript", level: 85 },
         { name: "JavaScript (ES6+)", level: 90 },
         { name: "Tailwind CSS", level: 95 },
+        { name: "Framer Motion", level: 85 },
         { name: "HTML5 & CSS3", level: 95 },
         { name: "Bootstrap 5", level: 90 }
       ]
@@ -71,6 +72,7 @@ export const skillsData = {
         { name: "Data Structures & Algorithms", level: 85 },
         { name: "Object-Oriented Programming (OOP)", level: 90 },
         { name: "Git & GitHub", level: 92 },
+        { name: "Vercel Deployment", level: 90 },
         { name: "Selenium (Python) Automation", level: 82 },
         { name: "VS Code & Postman", level: 90 },
         { name: "Figma UI Design", level: 80 },
@@ -134,6 +136,39 @@ export const thesisData = {
 };
 
 export const projectsData = [
+  {
+    id: "pizzahub",
+    name: "PizzaHub — Pizza Ordering & Delivery Platform",
+    category: "Full-Stack Web App",
+    tagline: "Role-based pizza ordering, real-time kitchen tracking & vendor subscription platform.",
+    image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=80",
+    techStack: ["Next.js 14", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Framer Motion", "Stripe", "JWT"],
+    liveUrl: "https://pizza-hub-client-psi.vercel.app",
+    deploymentPlatform: "Vercel",
+    clientRepo: "https://github.com/sjahanothye/PizzaHub-Client",
+    serverRepo: "https://github.com/sjahanothye/PizzaHub-Server",
+    brief: "Role-based pizza ordering and delivery platform where customers explore menus, place orders, and track live delivery progress while vendors manage menus and incoming orders in real time.",
+    description: `PizzaHub is a modern, full-stack, role-based food ordering and delivery platform supporting Admin, Vendor (Restaurant Owner), and Customer workflows. Built with Next.js 14 App Router, Tailwind CSS, Framer Motion, and an Express.js + MongoDB REST API.
+
+    Customers can browse curated pizza categories, filter and sort menus by price or location, save favorites to a wishlist, submit star ratings/reviews, toggle dark/light mode, and follow a live order-status timeline from kitchen acceptance to delivery. Vendors manage menu catalogs and incoming orders in real time and can upgrade via Stripe subscriptions, while Admins oversee platform users, approvals, and immutable transaction audits.`,
+    features: [
+      "Role-based portals & JWT authentication for Admin, Vendor, and Customer",
+      "6 pizza categories with live search, location filtering, and ascending/descending price sorting",
+      "Interactive live order-status timeline from kitchen acceptance to delivery",
+      "Vendor subscription upgrades powered by Stripe Checkout & webhooks",
+      "Customer reviews & 1–5 star ratings, saved wishlist, and dark/light mode toggle"
+    ],
+    challenges: [
+      "Enforcing strict role-based route separation and JWT authorization across Admin, Vendor, and Customer dashboards.",
+      "Implementing server-side search, multi-criteria filtering, and price sorting cleanly via Express REST query parameters.",
+      "Handling Stripe webhook verification and resilient MongoDB connection states in serverless Vercel deployments."
+    ],
+    futurePlans: [
+      "Add real-time WebSocket push notifications for instant kitchen-to-customer status updates.",
+      "Integrate live map-based delivery rider GPS tracking.",
+      "Expand vendor analytics with automated weekly revenue PDF exports."
+    ]
+  },
   {
     id: "healthconnect",
     name: "HealthConnect — Healthcare & Social Impact Platform",
