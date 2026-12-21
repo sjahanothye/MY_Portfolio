@@ -137,6 +137,39 @@ export const thesisData = {
 
 export const projectsData = [
   {
+    id: "ecocycle",
+    name: "EcoCycle — Smart Waste Collection & Recycling Platform",
+    category: "Full-Stack Web App",
+    tagline: "AI-assisted waste pickup scheduling, actual-weight Stripe billing & recycling analytics platform.",
+    image: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1000&q=80",
+    techStack: ["Next.js 15", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Better Auth", "Stripe", "Gemini AI", "Cloudinary"],
+    liveUrl: "https://ecocycle-smart-waste-platform.vercel.app",
+    apiUrl: "https://ecocycle-smart-waste-platform.onrender.com",
+    deploymentPlatform: "Vercel",
+    clientRepo: "https://github.com/sjahanothye/ecocycle-smart-waste-platform",
+    brief: "Full-stack smart waste collection and recycling platform connecting households and businesses with verified field operators, automated actual-weight Stripe billing, and Gemini AI recycling guidance.",
+    description: `EcoCycle is a complete, role-based Smart Waste Collection & Recycling Platform built with Next.js 15 (App Router, TypeScript), Express.js (TypeScript), MongoDB & Mongoose, Better Auth (JWT + Google OAuth), Stripe Checkout, Google Gemini AI, Cloudinary, Framer Motion, and Recharts.
+
+    Customers browse active waste categories with transparent per-kg rates in ৳, estimate pickup fees and CO₂ savings, submit multi-category pickup requests across 33 Dhaka service areas, track live status timelines, pay verified final bills via Stripe, and print/save invoices. Admins manage categories, operators, service areas, recycling centers, and MongoDB aggregation analytics, while Operators confirm pickup schedules, weigh waste on-site, and log recyclable vs. non-recyclable processing batches.`,
+    features: [
+      "Role-based portals & Better Auth JWT + Google OAuth RBAC for Admin, Operator, and Customer",
+      "Multi-step pickup booking across 12 waste categories & 33 Dhaka/Old Dhaka service areas",
+      "Backend final-fee computation (Actual Weight × Saved Unit Price) with Stripe server-side verification & printable invoices",
+      "EcoCycle AI floating recycling assistant powered by Google Gemini API with live DB category context",
+      "Advanced MongoDB aggregation analytics (Recharts), Cloudinary image uploads, and Dark/Light mode"
+    ],
+    challenges: [
+      "Bridging Better Auth JWT verification (JWKS) cleanly between Next.js (Vercel) and Express.js (Render) across cross-origin deployments.",
+      "Enforcing atomic payment idempotency locks and server-side Stripe verification to prevent duplicate transactions.",
+      "Validating operator waste sorting records so Recyclable + Non-Recyclable weights strictly match Actual Collected Weight."
+    ],
+    futurePlans: [
+      "Add real-time WebSocket push notifications and live GPS route tracking for field operators.",
+      "Integrate AI-based waste image classification to auto-suggest categories from uploaded photos.",
+      "Add automated monthly sustainability impact certificates for residential societies and corporate clients."
+    ]
+  },
+  {
     id: "pizzahub",
     name: "PizzaHub — Pizza Ordering & Delivery Platform",
     category: "Full-Stack Web App",

@@ -82,7 +82,7 @@ export default function ProjectModal({ project, onClose }) {
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-medium text-sm border border-slate-700 transition-all hover:scale-105"
               >
                 <Github className="w-4 h-4" />
-                <span>Client Repository (GitHub)</span>
+                <span>{project.serverRepo ? 'Client Repository (GitHub)' : 'GitHub Repository'}</span>
               </a>
             )}
 
@@ -95,6 +95,18 @@ export default function ProjectModal({ project, onClose }) {
               >
                 <Github className="w-4 h-4" />
                 <span>Server Repository</span>
+              </a>
+            )}
+
+            {project.apiUrl && (
+              <a
+                href={project.apiUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800/60 hover:bg-slate-800 text-emerald-300 hover:text-white font-medium text-xs border border-slate-700/60"
+              >
+                <ExternalLink className="w-3.5 h-3.5" />
+                <span>Live Backend API (Render)</span>
               </a>
             )}
           </div>
